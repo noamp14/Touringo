@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+
+  --box-background: #86efac;
+  --header-links: #166534;
+}
+
+[data-theme="dark"] {
+  --background: #292b2f;
+  --foreground: #ededed;
+
+  --box-background: #12522f;
+  --header-links: #49c039;
+}
+
+/* Base body styles for both themes */
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Input/textarea adjustments */
+[data-theme="dark"] input,
+[data-theme="dark"] textarea {
+  background-color: var(--background);
+}
+
+/* Ensure tailwind's dark works consistently */
+body.dark {
+  --background: #292b2f;
+  --foreground: #ededed;
+
+  --box-background: #12522f;
+  --header-links: #49c039;
+}
